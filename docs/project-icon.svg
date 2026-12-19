@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Where Do Continual Forecasters Forget?</title>
+  <rect width="128" height="128" rx="28" fill="#732E4E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 80Q35 37 49 80T77 80T105 80" stroke="#FFCE8C" stroke-width="7" />
+    <path d="M21 49Q42 13 63 49T105 49" stroke="white" stroke-width="7" />
+  </g>
+</svg>
